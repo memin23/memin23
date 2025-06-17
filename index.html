@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Order System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Coffee Order System</h1>
+    </header>
+
+    <main>
+        <section id="customer-input">
+            <h2>Customer Information</h2>
+            <label for="customer-name">Name:</label>
+            <input type="text" id="customer-name" name="customer-name">
+        </section>
+
+        <section id="product-selection">
+            <h2>Product Selection</h2>
+            <label for="bean-type">Bean Type:</label>
+            <select id="bean-type" name="bean-type">
+                <option value="blended">Blended</option>
+                <option value="whole">Whole Bean</option>
+            </select>
+
+            <label for="bag-size">Bag Size:</label>
+            <select id="bag-size" name="bag-size">
+                <option value="5lb">5 lb</option>
+                <option value="10lb">10 lb</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1">
+        </section>
+
+        <section id="total-price-display">
+            <h2>Total Price</h2>
+            <p><span id="total-price">0.00</span> Lps</p>
+        </section>
+
+        <button id="add-order-btn">Add Order</button>
+
+        <section id="current-orders">
+            <h2>Current Orders</h2>
+            <ul id="order-list">
+                <!-- Orders will be displayed here -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
