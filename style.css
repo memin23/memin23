@@ -1,188 +1,60 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
 body {
-    font-family: sans-serif;
-    margin: 20px;
-    background-color: #f4f4f4;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f0f0;
     color: #333;
-}
-
-header {
-    background-color: #333;
-    color: #fff;
-    padding: 1em 0;
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-header h1 {
-    margin: 0; /* Already here, but good to confirm */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
 }
 
 main {
     background-color: #fff;
-    padding: 20px;
+    padding: 2rem;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
 }
 
-section {
-    margin-bottom: 20px;
+h1 {
+    margin-top: 0;
+    color: #555;
 }
 
-h2 {
-    color: #333;
-    border-bottom: 2px solid #eee;
-    padding-bottom: 10px;
-    font-size: 1.5em; /* Default size */
+#synth-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.control {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
 }
 
 label {
-    display: block;
-    margin-bottom: 8px; /* Increased slightly for better spacing */
     font-weight: bold;
 }
 
-input[type="text"],
-input[type="number"],
-select {
-    width: 100%; /* Changed from calc(100% - 22px) */
-    padding: 10px;
-    margin-bottom: 10px;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    /* box-sizing: border-box; is now global */
+select, input[type="range"] {
+    width: 200px;
 }
 
 button {
-    background-color: #5cb85c;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #007bff;
     color: white;
-    padding: 12px 18px; /* Slightly increased padding */
     border: none;
     border-radius: 4px;
-    cursor: pointer;
-    font-size: 1em;
-    width: auto; /* Default width */
-    display: inline-block; /* To allow margin auto if needed or just fit content */
+    transition: background-color 0.2s;
 }
 
 button:hover {
-    background-color: #4cae4c;
-}
-
-#total-price-display p {
-    font-size: 1.2em;
-    font-weight: bold;
-}
-
-#total-price {
-    color: #5cb85c;
-}
-
-#current-orders ul {
-    list-style-type: none;
-    /* padding: 0; is now global */
-}
-
-#current-orders li {
-    background-color: #f0f0f0; /* Slightly more distinct background */
-    padding: 12px;
-    margin-bottom: 8px; /* Increased margin */
-    border-radius: 4px;
-    border-left: 5px solid #5cb85c; /* Added a left border for emphasis */
-    font-size: 1em; /* Default font size */
-}
-
-/* Media Queries */
-
-/* For screens smaller than 768px (tablets and large phones) */
-@media (max-width: 768px) {
-    body {
-        margin: 10px;
-    }
-
-    main {
-        padding: 15px;
-    }
-
-    h2 {
-        font-size: 1.3em;
-    }
-
-    label {
-        margin-bottom: 6px;
-    }
-
-    input[type="text"],
-    input[type="number"],
-    select {
-        padding: 8px;
-        margin-bottom: 8px;
-    }
-
-    button {
-        padding: 10px 15px;
-        font-size: 0.95em;
-    }
-
-    #current-orders li {
-        padding: 10px;
-        font-size: 1.05em; /* Increased font size for readability */
-        margin-bottom: 6px;
-    }
-}
-
-/* For screens smaller than 480px (very small mobile devices) */
-@media (max-width: 480px) {
-    body {
-        margin: 5px;
-    }
-
-    header h1 {
-        font-size: 1.5em; /* Reduced font size for header */
-    }
-
-    main {
-        padding: 10px;
-    }
-
-    h2 {
-        font-size: 1.15em; /* Further reduced font size */
-    }
-
-    label {
-        font-size: 0.9em;
-    }
-
-    input[type="text"],
-    input[type="number"],
-    select {
-        padding: 8px;
-        font-size: 0.9em;
-    }
-
-    button {
-        width: 100%; /* Make buttons full width */
-        padding: 12px 10px; /* Adjust padding for full width */
-        font-size: 1em; /* Ensure text is not too small */
-        margin-top: 10px; /* Add some margin when they stack */
-    }
-
-    #add-order-btn {
-        margin-bottom: 15px; /* Add space below add order button */
-    }
-
-    #total-price-display p {
-        font-size: 1.1em;
-    }
-
-    #current-orders li {
-        font-size: 0.95em; /* Adjust list item font size if needed */
-        padding: 8px;
-        border-left-width: 4px;
-    }
+    background-color: #0056b3;
 }
